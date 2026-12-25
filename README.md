@@ -14,6 +14,8 @@ Laboratório prático no Cisco Packet Tracer, montado do zero: separar uma rede 
         192.168.10.2   192.168.20.3  192.168.10.4   192.168.20.5
 ```
 
+![Topologia Router0, Switch0 e Switch1](imagens/topologia.jpg)
+
 ## Plano de endereçamento
 
 | VLAN | Nome | Rede | Gateway (subinterface) | Hosts |
@@ -101,6 +103,8 @@ show ip interface brief
 - ✅ Ping intra-VLAN 10 (Adm → adm) e intra-VLAN 20 (TI → ti), atravessando os dois switches pelo trunk.
 - ✅ Ping para o gateway de cada VLAN.
 - ✅ Ping inter-VLAN Adm 192.168.10.2 → TI 192.168.20.3 respondendo com **TTL=127** (o TTL decrementado prova que o pacote passou pelo roteador).
+
+![Ping inter-VLAN da Administração para a TI com TTL=127](imagens/ping-intervlan.jpg)
 
 ## Parte 2 — ACL estendida
 
