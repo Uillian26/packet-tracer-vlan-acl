@@ -129,6 +129,8 @@ show access-lists
 - ✅ Ping 192.168.10.2 → 192.168.20.3: **destination host unreachable** (bloqueado pela ACL).
 - ✅ Ping 192.168.10.2 → 192.168.20.2/20.5: responde normalmente (TTL=127) — o restante da rede não foi afetado.
 
+![Ping bloqueado para 20.3 e liberado para 20.2](imagens/ping-bloqueado-e-liberado.jpg)
+
 ## Lições do lab
 
 1. **Deny implícito:** ACL só com `deny` bloqueia todo o resto. Sempre fechar com `permit ip any any` quando a intenção é bloquear só um fluxo.
